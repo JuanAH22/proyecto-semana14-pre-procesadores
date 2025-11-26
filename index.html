@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ilustraciones Juan AH | Galería Dinámica</title>
+<link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    
+    <header class="header-sticky card-dark shadow-xl">
+        <div class="header-content">
+            <h1 class="text-3xl font-extrabold text-white h1-title">
+                Ilustraciones <span class="text-accent">Juan AH</span>
+            </h1>
+            <nav> 
+                <ul>
+                    <li><a href="#coleccion">Colección</a></li>
+                    <li><a href="#sobremi">Sobre Mí</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+
+        <section class="section-hero text-center pt-8">
+            <h2 class="text-5xl font-black text-primary mb-4" id="coleccion">
+                Obras Seleccionadas
+            </h2>
+            <p class="text-xl text-gray-400">
+                Colección de ilustraciones digitales y fan art.
+            </p>
+        </section>
+
+        <section class="section-filters py-8">
+            <div class="filters-container">
+                <button class="filter-btn primary-filter filter-1" data-filter="all">Todas las Obras</button>
+                <button class="filter-btn filter-2" data-filter="digital">Ilustración Digital</button>
+                <button class="filter-btn filter-3" data-filter="fanart">Fan Art</button>
+                <button class="filter-btn filter-4" data-filter="sketch">Retratos / Bocetos</button>
+            </div>
+        </section>
+        
+        <section class="gallery-container">
+            <div class="gallery-grid">
+                
+                <a href="#" class="artwork-card rounded-xl shadow-lg border-4 border-highlight-accent" data-category="fanart">
+                    <div class="h-48 overflow-hidden">
+                        <img src="ilustration_6.png" 
+                            alt="Obra: Danielle - New Jeans" 
+                            class="w-full h-full object-cover transition-scale"> 
+                    </div>
+                    <div class="p-5">
+                        <h4 class="art-title text-xl font-bold text-primary mb-1 transition-color">
+                            Danielle - New Jeans
+                        </h4> 
+                        <p class="text-sm text-gray-400 mb-3">
+                            <span class="font-semibold">Juan Aguilar Haro</span> | 2024
+                        </p>
+                        <span class="featured-tag">★ Destacada</span>
+                    </div>
+                </a>
+
+                <a href="#" class="artwork-card rounded-xl shadow-lg border-4 artwork-2" data-category="digital">
+                    <div class="h-48 overflow-hidden">
+                            <img src="tata.png" 
+                            alt="Obra: Tata Pensativo" 
+                            class="w-full h-full object-cover transition-scale">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="art-title text-xl font-bold text-primary mb-1 transition-color">
+                            Tata Pensativo
+                        </h4> 
+                        <p class="text-sm text-gray-400 mb-3">
+                            <span class="font-semibold">Juan Aguilar Haro</span> | 2024
+                        </p>
+                        <span class="collection-tag">Colección</span>
+                    </div>
+                </a>
+                    
+                <a href="#" class="artwork-card rounded-xl shadow-lg border-4 artwork-3" data-category="fanart">
+                    <div class="h-48 overflow-hidden">
+                        <img src="sandia.png" 
+                            alt="Obra: Steven Sandia" 
+                            class="w-full h-full object-cover transition-scale">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="art-title text-xl font-bold text-primary mb-1 transition-color">
+                            Steven Sandia
+                        </h4> 
+                        <p class="text-sm text-gray-400 mb-3">
+                            <span class="font-semibold">Juan Aguilar Haro</span> | 2024
+                        </p>
+                        <span class="collection-tag">Fan Art</span>
+                    </div>
+                </a>
+
+                <a href="#" class="artwork-card rounded-xl shadow-lg border-4 artwork-4" data-category="digital">
+                    <div class="h-48 overflow-hidden">
+                        <img src="ovejitas.png" 
+                            alt="Obra: Ovejitas" 
+                            class="w-full h-full object-cover transition-scale">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="art-title text-xl font-bold text-primary mb-1 transition-color">
+                            Ovejitas
+                        </h4> 
+                        <p class="text-sm text-gray-400 mb-3">
+                            <span class="font-semibold">Juan Aguilar Haro</span> | 2025
+                        </p>
+                        <span class="collection-tag">Colección</span>
+                    </div>
+                </a>
+
+                <a href="#" class="artwork-card rounded-xl shadow-lg border-4 artwork-5" data-category="fanart">
+                    <div class="h-48 overflow-hidden">
+                        <img src="snoopy.png" 
+                                alt="Obra: El enupi" 
+                                class="w-full h-full object-cover transition-scale">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="art-title text-xl font-bold text-primary mb-1 transition-color">
+                            Enupi
+                        </h4> 
+                        <p class="text-sm text-gray-400 mb-3">
+                            <span class="font-semibold">Juan Aguilar Haro</span> | 2025
+                        </p>
+                        <span class="collection-tag">Fan Art</span>
+                    </div>
+                </a>
+
+                <a href="#" class="artwork-card rounded-xl shadow-lg border-4 artwork-6" data-category="sketch">
+                    <div class="h-48 overflow-hidden">
+                        <img src="hombre.png" 
+                            alt="Obra: El hombre que araña" 
+                            class="w-full h-full object-cover transition-scale">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="art-title text-xl font-bold text-primary mb-1 transition-color">
+                            El Hombre que Araña
+                        </h4> 
+                        <p class="text-sm text-gray-400 mb-3">
+                            <span class="font-semibold">Juan Aguilar Haro</span> | 2025
+                        </p>
+                        <span class="collection-tag">Fan Art</span>
+                    </div>
+                </a>
+
+                <a href="#" class="artwork-card rounded-xl shadow-lg border-4 artwork-7" data-category="fanart">
+                    <div class="h-48 overflow-hidden">
+                        <img src="perla.png" 
+                            alt="Obra: Perla tite" 
+                            class="w-full h-full object-cover transition-scale">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="art-title text-xl font-bold text-primary mb-1 transition-color">
+                            Perla
+                        </h4> 
+                        <p class="text-sm text-gray-400 mb-3">
+                            <span class="font-semibold">Juan Aguilar Haro</span> | 2025
+                        </p>
+                        <span class="collection-tag">Fan Art</span>
+                    </div>
+                </a>
+
+                <a href="#" class="artwork-card rounded-xl shadow-lg border-4 artwork-8" data-category="fanart">
+                    <div class="h-48 overflow-hidden">
+                        <img src="gato.png" 
+                            alt="Obra: Gato onichan" 
+                            class="w-full h-full object-cover transition-scale">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="art-title text-xl font-bold text-primary mb-1 transition-color">
+                            Gato intelectual
+                        </h4> 
+                        <p class="text-sm text-gray-400 mb-3">
+                            <span class="font-semibold">Juan Aguilar Haro</span> | 2025
+                        </p>
+                        <span class="collection-tag">Fan Art</span>
+                    </div>
+                </a>
+
+                <a href="#" class="artwork-card rounded-xl shadow-lg border-4 artwork-9" data-category="fanart">
+                    <div class="h-48 overflow-hidden">
+                        <img src="Gato intelectual negrito.png" 
+                            alt="Obra: Gato Nigga" 
+                            class="w-full h-full object-cover transition-scale">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="art-title text-xl font-bold text-primary mb-1 transition-color">
+                            Gato intelectual - Nigga
+                        </h4> 
+                        <p class="text-sm text-gray-400 mb-3">
+                            <span class="font-semibold">Juan Aguilar Haro</span> | 2025
+                        </p>
+                        <span class="collection-tag">Fan Art</span>
+                    </div>
+                </a>
+
+                <a href="#" class="artwork-card rounded-xl shadow-lg border-4 artwork-10" data-category="fanart">
+                    <div class="h-48 overflow-hidden">
+                        <img src="momazo.png" 
+                            alt="Obra: Momazos Ori" 
+                            class="w-full h-full object-cover transition-scale">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="art-title text-xl font-bold text-primary mb-1 transition-color">
+                            Momazos Ori
+                        </h4> 
+                        <p class="text-sm text-gray-400 mb-3">
+                            <span class="font-semibold">Juan Aguilar Haro</span> | 2025
+                        </p>
+                        <span class="collection-tag">Fan Art</span>
+                    </div>
+                </a>
+
+                <a href="#" class="artwork-card rounded-xl shadow-lg border-4 artwork-11" data-category="fanart">
+                    <div class="h-48 overflow-hidden">
+                        <img src="pomponpurin.png" 
+                            alt="Obra: Pomponpurin Crayon" 
+                            class="w-full h-full object-cover transition-scale">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="art-title text-xl font-bold text-primary mb-1 transition-color">
+                            Pomponpurin - Estilo 1
+                        </h4> 
+                        <p class="text-sm text-gray-400 mb-3">
+                            <span class="font-semibold">Juan Aguilar Haro</span> | 2025
+                        </p>
+                        <span class="collection-tag">Fan Art</span>
+                    </div>
+                </a>
+
+                <a href="#" class="artwork-card rounded-xl shadow-lg border-4 artwork-12" data-category="fanart">
+                    <div class="h-48 overflow-hidden">
+                        <img src="Ponpompurin-rosita.png" 
+                            alt="Obra: Pomponpurin Rosita" 
+                            class="w-full h-full object-cover transition-scale">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="art-title text-xl font-bold text-primary mb-1 transition-color">
+                            Pomponpurin - Estilo 2
+                        </h4> 
+                        <p class="text-sm text-gray-400 mb-3">
+                            <span class="font-semibold">Juan Aguilar Haro</span> | 2025
+                        </p>
+                        <span class="collection-tag">Fan Art</span>
+                    </div>
+                </a>
+
+                <a href="#" class="artwork-card rounded-xl shadow-lg border-4 artwork-13" data-category="fanart">
+                    <div class="h-48 overflow-hidden">
+                        <img src="nigga.png" 
+                            alt="Obra: Cara fea" 
+                            class="w-full h-full object-cover transition-scale">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="art-title text-xl font-bold text-primary mb-1 transition-color">
+                            Cara?
+                        </h4> 
+                        <p class="text-sm text-gray-400 mb-3">
+                            <span class="font-semibold">Juan Aguilar Haro</span> | 2025
+                        </p>
+                        <span class="collection-tag">Fan Art</span>
+                    </div>
+                </a>
+
+                <a href="#" class="artwork-card rounded-xl shadow-lg border-4 artwork-14" data-category="fanart">
+                    <div class="h-48 overflow-hidden">
+                        <img src="Flowey.png" 
+                            alt="Obra: Flor Amarilla" 
+                            class="w-full h-full object-cover transition-scale">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="art-title text-xl font-bold text-primary mb-1 transition-color">
+                            La Flor
+                        </h4> 
+                        <p class="text-sm text-gray-400 mb-3">
+                            <span class="font-semibold">Juan Aguilar Haro</span> | 2025
+                        </p>
+                        <span class="collection-tag">Fan Art</span>
+                    </div>
+                </a>
+
+                <a href="#" class="artwork-card rounded-xl shadow-lg border-4 artwork-15" data-category="fanart">
+                    <div class="h-48 overflow-hidden">
+                        <img src="amore.png" 
+                            alt="Obra: Carta" 
+                            class="w-full h-full object-cover transition-scale">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="art-title text-xl font-bold text-primary mb-1 transition-color">
+                            Cartas
+                        </h4> 
+                        <p class="text-sm text-gray-400 mb-3">
+                            <span class="font-semibold">Juan Aguilar Haro</span> | 2025
+                        </p>
+                        <span class="collection-tag">Fan Art</span>
+                    </div>
+                </a>
+
+                <a href="#" class="artwork-card rounded-xl shadow-lg border-4 artwork-16" data-category="fanart">
+                    <div class="h-48 overflow-hidden">
+                        <img src="Momo de tuais rojo.png" 
+                            alt="Obra: Rojitam" 
+                            class="w-full h-full object-cover transition-scale">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="art-title text-xl font-bold text-primary mb-1 transition-color">
+                            Rojitam
+                        </h4> 
+                        <p class="text-sm text-gray-400 mb-3">
+                            <span class="font-semibold">Juan Aguilar Haro</span> | 2025
+                        </p>
+                        <span class="collection-tag">Fan Art</span>
+                    </div>
+                </a>
+
+                <a href="#" class="artwork-card rounded-xl shadow-lg border-4 artwork-17" data-category="fanart">
+                    <div class="h-48 overflow-hidden">
+                        <img src="The Happy Dictator.png" 
+                            alt="Obra: Tudi" 
+                            class="w-full h-full object-cover transition-scale">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="art-title text-xl font-bold text-primary mb-1 transition-color">
+                            2-D India - Tudi
+                        </h4> 
+                        <p class="text-sm text-gray-400 mb-3">
+                            <span class="font-semibold">Juan Aguilar Haro</span> | 2025
+                        </p>
+                        <span class="collection-tag">Fan Art</span>
+                    </div>
+                </a>
+
+                <a href="#" class="artwork-card rounded-xl shadow-lg border-4 artwork-18" data-category="fanart">
+                    <div class="h-48 overflow-hidden">
+                        <img src="Uraka.png" 
+                            alt="Obra: Uraka" 
+                            class="w-full h-full object-cover transition-scale">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="art-title text-xl font-bold text-primary mb-1 transition-color">
+                            La Urakas
+                        </h4> 
+                        <p class="text-sm text-gray-400 mb-3">
+                            <span class="font-semibold">Juan Aguilar Haro</span> | 2025
+                        </p>
+                        <span class="collection-tag">Fan Art</span>
+                    </div>
+                </a>
+
+                <a href="#" class="artwork-card rounded-xl shadow-lg border-4 artwork-19" data-category="fanart">
+                    <div class="h-48 overflow-hidden">
+                        <img src="Michis en el mar acercamiento.png" 
+                            alt="Obra: cat" 
+                            class="w-full h-full object-cover transition-scale">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="art-title text-xl font-bold text-primary mb-1 transition-color">
+                            Cats
+                        </h4> 
+                        <p class="text-sm text-gray-400 mb-3">
+                            <span class="font-semibold">Juan Aguilar Haro</span> | 2025
+                        </p>
+                        <span class="collection-tag">Fan Art</span>
+                    </div>
+                </a>
+
+                <a href="#" class="artwork-card rounded-xl shadow-lg border-4 artwork-20" data-category="fanart">
+                    <div class="h-48 overflow-hidden">
+                        <img src="Cinamoon.png" 
+                            alt="Obra: canela" 
+                            class="w-full h-full object-cover transition-scale">
+                    </div>
+                    <div class="p-5">
+                        <h4 class="art-title text-xl font-bold text-primary mb-1 transition-color">
+                            Cinnamoon
+                        </h4> 
+                        <p class="text-sm text-gray-400 mb-3">
+                            <span class="font-semibold">Juan Aguilar Haro</span> | 2025
+                        </p>
+                        <span class="collection-tag">Fan Art</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-style" id="contacto">
+        <div class="footer-content">
+            <p class="text-sm">&copy; 2025 Galería. Todos los derechos reservados.</p>
+            <p class="text-xs mt-1">Implementación de conceptos de Animación Web. Diseño y Programación WEB</p>
+            <p class="text-xs mt-1" id="sobremi">Creado por Juan Aguilar Haro</p>
+        </div>
+    </footer>
+</body>
+</html>
